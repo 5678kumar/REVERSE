@@ -1,0 +1,8 @@
+# TEMPLATE ONLY.
+# Replace this example with the exact MCP configuration documented by
+# the upstream REA release you installed. Do not assume the command below
+# is a valid launcher for every REA version.
+#
+# [mcp_servers.rea]
+# command = "..."
+# args = ["..."]

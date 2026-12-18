@@ -1,0 +1,17 @@
+{
+  "name": "rea-cross-platform-toolkit",
+  "version": "0.1.0",
+  "description": "Portable skill and integration guidance for authorized REA-based software investigation.",
+  "author": {
+    "name": "REA Cross-Platform Toolkit contributors"
+  },
+  "repository": "https://github.com/5678kumar/rea-cross-platform-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "reverse-engineering",
+    "software-analysis",
+    "mcp",
+    "agent-skill"
+  ],
+  "skills": "../../skills"
+}

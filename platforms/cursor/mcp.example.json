@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rea": {
+      "_comment": "Template only. Replace with the exact launcher command and arguments from the upstream REA release you installed.",
+      "command": "REPLACE_WITH_UPSTREAM_COMMAND",
+      "args": [
+        "REPLACE_WITH_UPSTREAM_ARGUMENTS"
+      ]
+    }
+  }
+}
